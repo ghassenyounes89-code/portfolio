@@ -21,7 +21,7 @@ import {
   Globe,
 } from "lucide-react"
 
-const API_URL = "https://portfoliobackend-zqq.onrender.com"
+const API_URL = "https://portfoliobackend-zqrp.onrender.com"
 
 
 // Translation dictionaries
