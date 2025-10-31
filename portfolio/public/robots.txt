@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://younesdev.netlify.app/sitemap.xml
